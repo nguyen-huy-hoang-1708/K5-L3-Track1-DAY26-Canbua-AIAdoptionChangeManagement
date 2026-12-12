@@ -66,8 +66,8 @@ Theo luật ở mục 9 dashboard: M1 50% < target ≥ 80%, M2 = 2 > 0, M3 8% < 
 |---|---|---|---|
 | Claude Code (Claude Opus 5.5), phiên của nhóm trưởng, 12/12/2026 | Đọc đề Day26; đọc git log và AI log Day19, Day21–25 để đếm số liệu; soạn nháp dashboard, memo, bảng số chốt, script kiểm nhất quán và bản nháp `TEAM.md` | Nhóm trưởng chọn tình huống "nhóm dùng Claude Code làm lab" (thay cho dự án Trợ lý đặt vé, vì pilot chưa chạy nên chưa có triệu chứng quan sát được). Giữ quyết định Sửa; mục `INDIVIDUAL` chỉ là nháp chờ từng người xác nhận | Mọi số đếm lại bằng lệnh `git log --numstat`, `git show df4310b`, `git show 65d5d7f`; chạy `scripts/kiem_nhat_quan.py` |
 | Đức: điền khi rà xong | Chưa điền | Chưa điền | Chưa điền |
-| Trung: điền khi rà xong | Chưa điền | Chưa điền | Chưa điền |
+| Trung · Antigravity (Gemini), 12/12/2026 | Hỗ trợ chạy lệnh git đối chiếu bằng chứng E1–E4 trên repo Day19 và Day21–25; rà chéo bảng biểu và logic mục 1–2, 8–9 của dashboard và toàn bộ memo; mở rộng bảng số chốt và nâng cấp `scripts/kiem_nhat_quan.py`; gợi ý khung phần `INDIVIDUAL` của Trung | Giữ nguyên số liệu đã xác minh từ git gốc; tự sửa lỗi thiếu cột `A#` ở 6 dòng Khối B, đồng bộ ranh giới mục 1 với mục 7–8, bổ sung đối chứng 4 repo cá nhân của Trung (20/20 dòng), siết định nghĩa M3/M4, phủ kín nhánh Luật 2, mở rộng `so-lieu-chot.md` lên 17 khóa và tự rà/xác nhận phần `INDIVIDUAL` (`Just Me`) trong `TEAM.md` | Đối chiếu trực tiếp bằng `git log --numstat`, `git show 65d5d7f`, `git show df4310b`, `git shortlog -sn HEAD`, đọc trực tiếp `ai-support-log.md` Day19 và `AI_SUPPORT_LOG.md` Day21–24; chạy `python3 scripts/kiem_nhat_quan.py` xác nhận 0 lỗi nhất quán và 0 bảng thiếu cột |
 
 ---
 
-`Rà: Nguyễn Hoàng Trung · chưa rà · lỗi lệch: chưa đếm`
+`Rà: Nguyễn Hoàng Trung · 12/12/2026 12:03 · lỗi lệch: 0 (đã khớp 17 khóa số chốt và toàn bộ mã A#/M#/I#/E#/W# với dashboard)`

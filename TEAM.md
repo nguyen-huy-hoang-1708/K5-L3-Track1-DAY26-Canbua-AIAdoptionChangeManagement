@@ -34,7 +34,6 @@ Cả 3 người phải giải thích được đường đi triệu chứng → 
 
 ### NguyenHoangTrung-2A202603826
 
-- **Công việc đã làm:** Theo phân công: kiểm lại số liệu E1–E4 bằng `git log --numstat`/`git show`; quét năm vùng; giữ bảng số chốt; chạy `scripts/kiem_nhat_quan.py`; đo M1–M6 kỳ Day26; rà chéo mục 1–2, 8–9 và memo. *Trung tự sửa theo việc thực tế đã làm.*
-- **Minh chứng:** `report/dashboard-v2.md` mục 3, 4 và bảng kỳ đo Day26; `report/so-lieu-chot.md`; `scripts/kiem_nhat_quan.py`.
-- **Điều đã học:** Trung tự viết.
-- **Trạng thái:** chờ Trung xác nhận trước 23:30 12/12/2026.
+- **Công việc đã làm:** Kiểm chứng độc lập toàn bộ bằng chứng E1–E4 bằng `git log --numstat`, `git show 65d5d7f`, `git show df4310b`, `git shortlog -sn HEAD` trên repo Day19/Day25 và đếm lại AI log gốc Day19 cùng 4 repo cá nhân Day21–24 của bản thân (20/20 dòng, cả 4 ngày đều có `kiem_nop_bai.py`); hoàn thiện mục 3–4 (quét năm vùng, E1–E4, Khối A); rà chéo mục 1–2, 8–9 của dashboard và toàn bộ memo (phát hiện và sửa lỗi bảng Khối B thiếu cột `A#` ở cả 6 dòng M1–M6, đồng bộ ranh giới mục 1 với mục 7–8, siết định nghĩa M3/M4 và phủ kín nhánh Luật 2); mở rộng `report/so-lieu-chot.md` lên 17 khóa dùng chung; nâng cấp `scripts/kiem_nhat_quan.py` (thêm kiểm liên kết 2 chiều Khối A ↔ B, số cột bảng Markdown, mã `I#/E#/W#`, cổng nộp `--chot-nop` và đo nhanh `--do-day26`); cập nhật tiến độ đo trung gian kỳ Day26 và điền dòng sử dụng AI của bản thân trong memo.
+- **Minh chứng:** `report/dashboard-v2.md` (mục 3–4, sửa bảng Khối B & Luật 2 ở mục 8–9, bảng kỳ đo Day26 và 2 dòng `Rà:` ở mục 1–2, 8–9); `report/so-lieu-chot.md`; `scripts/kiem_nhat_quan.py`; `report/decision-memo.md` (dòng AI log và dòng `Rà:` của Trung).
+- **Điều đã học:** Chính bằng chứng Day25 (commit `65d5d7f` dùng AI dù AI log ghi đã tự kiểm nhưng vẫn lọt 2 lỗi lệch) và lỗi Day26 (bản nháp AI bỏ sót cột `A#` trên cả 6 dòng Khối B mà script cũ không bắt được) cho thấy tự kiểm cảm tính không chặn được lỗi sau AI; chỉ khi có bảng số chốt, người rà độc lập khác owner và script kiểm cấu trúc/cổng nộp tự động thì chất lượng đầu ra nhóm mới giữ ổn định được.
