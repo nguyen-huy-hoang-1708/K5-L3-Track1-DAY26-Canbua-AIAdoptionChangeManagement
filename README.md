@@ -1,5 +1,16 @@
 # K5 · L3 · Track 1 · Day26 · AI Adoption & Change Management
 
+> ## Bài nộp nhóm Canbua
+>
+> **Tình huống:** Claude Code trong lab nhóm của chính nhóm Canbua (3 thành viên). Vướng ở bước rà soát sau khi AI soạn nháp. **Quyết định: Sửa** (đề xuất có điều kiện).
+>
+> | Sản phẩm | Tệp |
+> |---|---|
+> | Dashboard Hành Động v2 | [report/dashboard-v2.md](report/dashboard-v2.md) |
+> | Memo quyết định | [report/decision-memo.md](report/decision-memo.md) |
+> | Thành viên và phân công | [TEAM.md](TEAM.md) |
+> | Bảng số chốt · script kiểm nhất quán | [report/so-lieu-chot.md](report/so-lieu-chot.md) · [scripts/kiem_nhat_quan.py](scripts/kiem_nhat_quan.py) (`python3 scripts/kiem_nhat_quan.py`) |
+
 **Bài nhóm · 120 phút · mỗi nhóm nộp đúng một repo chung.** Nhóm trưởng fork repo đề bài và nộp link fork của nhóm. Thành viên không tạo repo nộp riêng. Tệp [TEAM.md](TEAM.md) ở thư mục gốc là bắt buộc và phải có đầy đủ danh sách thành viên.
 
 ## Bài tập
