@@ -27,10 +27,10 @@ Cả 3 người phải giải thích được đường đi triệu chứng → 
 
 ### TruongAnhDuc-2A202604096
 
-- **Công việc đã làm:** Theo phân công: dựng AS-IS/TO-BE cho W1–W3, điểm bàn giao (điều kiện, người nhận, hạn phút 100, phương án quá hạn), ba ca thử luồng, lộ trình 30–60–90; rà chéo mục 3–4. *Đức tự sửa theo việc thực tế đã làm.*
+- **Công việc đã làm:** Theo phân công: dựng AS-IS/TO-BE cho W1–W3, điểm bàn giao (điều kiện, người nhận, hạn phút 100, phương án quá hạn), ba ca thử luồng, lộ trình 30–60–90; rà chéo mục 3–4. 
 - **Minh chứng:** `report/dashboard-v2.md` mục 5, 6, 7; dòng `Rà:` ở mục 3–4.
-- **Điều đã học:** Đức tự viết.
-- **Trạng thái:** chờ Đức xác nhận trước 23:30 12/12/2026.
+- **Điều đã học:** Điểm bàn giao phải gắn với lúc bài thay đổi, không chỉ gắn với một mốc giờ. Lỗi Day25 vào repo lúc 13:49, sau giờ lab, nên hạn rà ở phút 100 không chặn được; luồng mới cần thêm bước rà lại khi bài bị sửa sau khi đã rà. Script cũng không thay được người rà: nó vẫn báo `OK` khi một file chứa hai số trái nhau.
+- **Trạng thái:** mục "Điều đã học" do  Đức(12/12/2026), dựa trên kết quả rà mục 3–7.
 
 ### NguyenHoangTrung-2A202603826
 
